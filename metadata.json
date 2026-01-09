@@ -1,0 +1,7 @@
+{
+  "name": "Neon Hand Tracker",
+  "description": "Real-time hand tracking visualization using MediaPipe and Gemini API for gesture analysis.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
